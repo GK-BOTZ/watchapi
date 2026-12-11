@@ -9,9 +9,10 @@ import random
 
 
 DOMAINS = [
-"https://serene-brushlands-72781-fb40f4a5e926.herokuapp.com/",
 "https://cryptic-atoll-90937-7b7c2433b528.herokuapp.com/",
 "https://lit-forest-91753-e86dafd1de80.herokuapp.com/",
+"https://arcane-brook-79402-8b360d141f79.herokuapp.com",
+"https://serene-brushlands-72781-fb40f4a5e926.herokuapp.com/",
 ]
 
 
